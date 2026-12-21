@@ -1,0 +1,94 @@
+# Java 后端 + AI 应用 春招冲刺计划
+
+> 启动日期：2026-12-21 ｜ 身份：2027 届大四本科生 ｜ 每天投入：4-5 小时
+> 目标：春招拿到 Java 后端 / AI 应用开发岗位 offer
+
+## 关键时间节点
+
+| 时间 | 事项 |
+|---|---|
+| 2026-12-21 ~ 2027-01-17（W1-4） | 基础补强 + Spring Boot 速通 + 第一个上线项目 + 大模型部署入门 |
+| 2027-01-18 ~ 2027-02-07（W5-7） | 主力项目（AI 增强后端）+ 部署上线 + 技术博客（春节 2/6，期间保持轻量学习） |
+| 2027-01-中下旬 | 简历初版完成，开始投递补录/提前批 |
+| 2027-02-08 ~ 02-21（W8） | 简历定稿、八股冲刺、模拟面试、批量投递 |
+| 2027-02-22 起（W9+） | 春招高峰：边投、边面、边补，每周复盘 |
+
+## 双轨策略
+
+- **主线**：Java 后端（Spring Boot + MySQL + Redis + MQ + Docker + Spring Cloud 基础）
+- **加成线**：AI 应用工程化（vibe coding 工作流 + 本地大模型部署 + RAG + Agent/MCP + Spring AI / LangChain4j）
+- **核心项目**：把 AI 能力做进主力后端项目里（如"企业知识库智能工单/客服系统"），一个项目同时覆盖两条线，可复用为毕业设计
+
+## 每日 4-5 小时模板
+
+| 时段 | 时长 | 内容 |
+|---|---|---|
+| 主线 | 1.5-2h | Java / MySQL / Spring / Redis 等后端内容 |
+| 加成线 | 1-1.5h | 大模型部署、RAG、Agent、Spring AI 实操 |
+| 算法 | 0.5-1h | LeetCode 1-2 题 |
+| 收尾 | 0.5h | 学习笔记 + git commit + 记录疑问 |
+
+原则：全程用 AI 编程工具辅助（vibe coding），但写下的每行关键代码必须自己理解、能讲清楚。
+
+## 阶段任务
+
+### Phase 1（W1-2，12/21-1/3）基础补强 + 速通
+- Java 高频基础：集合源码（HashMap/ArrayList）、并发入门、JVM 内存与 GC 基础
+- MySQL 强化：索引/B+树、事务隔离级别、MVCC、explain
+- Spring Boot 快速上手：REST API、MyBatis-Plus、参数校验、统一异常、JWT 登录
+- AI 入门：LLM 基本概念、API 调用、Ollama 本地部署 Qwen、配置 AI 编程工具
+- 算法：LeetCode 累计 30 题
+- 验收：能用 Spring Boot + MySQL 写出带登录的增删改查接口
+
+### Phase 2（W3-4，1/4-1/17）项目 1 + 部署
+- Redis 基础（数据类型、缓存、Spring Cache）、Docker 基础、Linux 常用命令
+- 项目 1：博客/笔记/后台管理类 CRUD 项目，Docker 部署到云服务器公网可访问
+- AI：Prompt 工程、结构化输出、Function Calling；用 Spring AI / LangChain4j 调通本地模型
+- 简历初版（1 月中下旬）
+- 算法：累计 60 题
+
+### Phase 3（W5-7，1/18-2/7）主力项目（AI 增强）
+- Spring Cloud Alibaba（Nacos / Gateway / OpenFeign）按需学，先模块化再拆微服务
+- RabbitMQ 基础、JUC 进阶、JVM 调优常识
+- AI：RAG 全流程（切分、embedding、向量库 pgvector/Redis Stack/Milvus、检索、重排、引用溯源、评测）、Agent/MCP 概念与实现、vLLM 部署与压测、SSE 流式输出、限流降级与成本控制
+- 项目 2（主力）：Spring Boot + MySQL + Redis + RabbitMQ + Spring AI/LangChain4j + 向量库 + Ollama/vLLM(Qwen) + Docker Compose + Nginx
+- 交付：公网可访问、GitHub README（架构图、亮点、压测数据）、2-3 篇技术博客
+- 算法：累计 150 题（Hot 100 为主）
+
+### Phase 4（W8，2/8-2/21）面试冲刺 + 投递
+- 八股专题复盘：Java、MySQL、Redis、Spring、网络、操作系统、MQ、分布式、AI/RAG 项目追问
+- 简历定稿 + 模拟面试
+- 集中投递：牛客、Boss 直聘、公司官网校招、内推
+
+### Phase 5（W9 起）春招面试期
+- 每场面试当天复盘，补进自己的 Q&A 知识库
+- 持续刷题保持手感，针对弱项补漏
+- 谈薪与 offer 选择
+
+## AI 加成线 8 周大纲
+
+1. LLM 基础概念 + API 调用 + Ollama 本地部署 + vibe coding 工具上手
+2. Prompt 工程 + 结构化输出 + Function Calling + Spring AI / LangChain4j
+3. RAG 基础：文档切分、embedding、向量库、极简 RAG demo
+4. RAG 进阶：混合检索、重排、引用、评测、幻觉控制，接入主项目
+5. Agent 与 MCP：工具调用、Agent 循环、工作流编排
+6. vLLM 部署 Qwen + 量化概念 + OpenAI 兼容接口 + 并发压测
+7. 工程化：SSE 流式、限流降级、语义缓存、成本控制、监控日志
+8. 打磨简历亮点 + 技术博客 + AI 方向面试题
+
+## vibe coding 原则
+
+- 工具选 1-2 个主力（Claude Code / Cursor / Copilot / Codex），不要天天换
+- 工作流：写清需求 → AI 拆任务 → 小步生成 → 自己 review + 跑测试 → 不懂就让 AI 讲透 → 能独立复述
+- 红线：核心代码必须自己懂，面试官一定会追问；AI 生成的代码要改过、测过
+- 加分项：把"如何用 AI 高效交付 + 如何保证质量"讲成自己的方法论（写进 README 或博客）
+
+## 资源
+
+- 后端：JavaGuide、小林 coding、Spring 官方文档、B站黑马/尚硅谷一套跟完
+- 算法：LeetCode 热题 100、Hello 算法
+- AI：Spring AI / LangChain4j 官方文档、Ollama 文档、vLLM 文档、各家模型 API 文档
+
+## 每日执行记录
+
+（每天在此追加：日期 | 完成内容 | 卡点 | 明日计划）
