@@ -85,9 +85,33 @@
 
 ## 资源
 
-- 后端：JavaGuide、小林 coding、Spring 官方文档、B站黑马/尚硅谷一套跟完
-- 算法：LeetCode 热题 100、Hello 算法
-- AI：Spring AI / LangChain4j 官方文档、Ollama 文档、vLLM 文档、各家模型 API 文档
+### 文档 / 网站
+- 后端八股：JavaGuide（javaguide.cn，GitHub: Snailclimb/JavaGuide）、CS-Notes（CyC2018/CS-Notes）、advanced-java（doocs/advanced-java）
+- 图解系列：小林 coding（xiaolincoding.com：MySQL / Redis / 网络 / 操作系统）
+- 算法：代码随想录（programmercarl.com，GitHub: youngyangyang04/leetcode-master）、Hello 算法（krahets/hello-algo，动画图解）、labuladong 算法小抄（labuladong/fucking-algorithm）、LeetCode 热题 100
+- AI：Ollama 文档（ollama.com）、Spring AI 文档、LangChain4j 文档、vLLM 文档
+
+### GitHub 教学仓库
+- 入门/八股：Snailclimb/JavaGuide、CyC2018/CS-Notes、doocs/advanced-java
+- 算法：krahets/hello-algo、youngyangyang04/leetcode-master、labuladong/fucking-algorithm、doocs/leetcode
+- 实战项目（学习用）：macrozheng/mall（+ mall-learning 教程）、newbee-ltd/newbee-mall、linlinjava/litemall、YunaiV/ruoyi-vue-pro（芋道，代码质量高）、spring-projects/spring-petclinic（官方示例）
+- 大模型：datawhalechina/self-llm（国内开源大模型部署指南，Qwen/vLLM/LoRA）、datawhalechina/llm-universe（动手学大模型应用开发）、datawhalechina/happy-llm、NirDiamant/RAG_Techniques（RAG 技巧合集）、mlabonne/llm-course、microsoft/generative-ai-for-beginners、rasbt/LLMs-from-scratch
+- Java + AI 落地：spring-projects/spring-ai、langchain4j/langchain4j-examples、ollama/ollama、vllm-project/vllm
+- MCP / vibe coding：modelcontextprotocol/servers、hesreallyhim/awesome-claude-code、anthropics/claude-code
+- Awesome 合集：akullpp/awesome-java
+
+### 视频课（B 站，选一套跟完，别换来换去）
+- Java 基础：黑马程序员《Java 从入门到起飞》或 尚硅谷《JavaSE》
+- MySQL：尚硅谷《MySQL 基础 + 进阶》
+- Spring Boot：黑马《SpringBoot3 + Vue3》（注意用 Spring Boot 3.x，别跟 2.x 老教程）
+- 实战课：黑马《苍穹外卖》/《黑马点评》/ 尚硅谷《谷粒商城》——适合练手，但简历主力项目要自己做出差异化
+- 计算机基础：湖科大教书匠《计算机网络》、王道《操作系统》
+- 大模型：李宏毅《生成式 AI 导论》、吴恩达 DeepLearning.AI 短课、Datawhale 相关课程
+
+### 使用提醒
+- 大仓库只下载最新一次提交：`git clone --depth 1 <地址>`；clone 慢可改用本机已配置的 SSH
+- 项目仓库是用来"读 + 改 + 借鉴"的，不要照抄当简历项目
+
 
 ## 每日执行记录
 
