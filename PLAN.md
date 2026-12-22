@@ -121,4 +121,12 @@
   - 完成：制定 8 周冲刺计划；配置 Git + SSH（github.com:443 被重置，改走 ssh.github.com:443），仓库 `java-backend-learning` 建好并推送；补充资源清单；开始面向对象重学（类与对象、`new` 过程、构造方法、this、封装/private 意义、成员变量 vs 局部变量），笔记写入 `notes/2026-12-21.md`
   - 卡点：OOP 基础遗忘较多（多态、成员变量/局部变量、构造方法特点不清）；`this` 掌握 OK
   - 明日计划：12-22 上午看继承与重写，下午学多态并写代码验证，晚上完成 Student 校验练习 + 笔记推送；刷 2 道 LeetCode
+- **2026-12-22（Day 2）**
+  - 完成：继承、方法重写、多态；多态 8 题小测（3 对 / 2 半对 / 3 不会：重载 vs 重写、变量看左边、向下转型 + instanceof、初始化顺序待补）；LeetCode 1 两数之和只会暴力 O(n²)，复盘写入 `algo/0001-two-sum.md`；建好独立 `algo/` 复盘文件夹；装好 Ollama 并配置 `qwen3:8b`
+  - 卡点：重写规则记错（参数列表必须完全相同）；多态里成员变量看左边混淆
+  - 明日计划：12-23 上午 OOP 尾巴（抽象类/接口、equals/hashCode、String/包装类），下午 ArrayList / HashMap 源码 + 重写两数之和 O(n)
+- **2026-12-23（Day 3）**
+  - 完成（自报）：OOP 尾巴（抽象类/接口、equals/hashCode、String/包装类）、ArrayList / HashMap 源码、LeetCode 1 O(n) 复写；Ollama `qwen3:8b` 跑通
+  - 待办：`notes/2026-12-23.md` 尚未提交到仓库；12-22 小测纠正的 4 个点待补进笔记
+  - 明日计划：12-24 并发入门（线程创建、生命周期、常用方法、synchronized、线程池核心参数）+ JVM 基础（内存区域、GC 常识）；LeetCode 217 存在重复元素 / 242 有效的字母异位词
 
