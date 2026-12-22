@@ -122,11 +122,12 @@
   - 卡点：OOP 基础遗忘较多（多态、成员变量/局部变量、构造方法特点不清）；`this` 掌握 OK
   - 明日计划：12-22 上午看继承与重写，下午学多态并写代码验证，晚上完成 Student 校验练习 + 笔记推送；刷 2 道 LeetCode
 - **2026-12-22（Day 2）**
-  - 完成：继承、方法重写、多态；多态 8 题小测（3 对 / 2 半对 / 3 不会：重载 vs 重写、变量看左边、向下转型 + instanceof、初始化顺序待补）；LeetCode 1 两数之和只会暴力 O(n²)，复盘写入 `algo/0001-two-sum.md`；建好独立 `algo/` 复盘文件夹；装好 Ollama 并配置 `qwen3:8b`
+  - 完成：继承、方法重写、多态；多态 8 题小测（3 对 / 2 半对 / 3 不会：重载 vs 重写、变量看左边、向下转型 + instanceof、初始化顺序待补）；LeetCode 1 两数之和只会暴力 O(n²)，复盘写入 `algo/0001-two-sum.md`；建好独立 `algo/` 复盘文件夹；装好 Ollama 并配置 `qwen3:8b`；新增 LeetCode 704 二分查找笔记（整理为 `algo/0002-binary-search.md` 并入索引，待补全）
   - 卡点：重写规则记错（参数列表必须完全相同）；多态里成员变量看左边混淆
   - 明日计划：12-23 上午 OOP 尾巴（抽象类/接口、equals/hashCode、String/包装类），下午 ArrayList / HashMap 源码 + 重写两数之和 O(n)
-- **2026-12-23（Day 3）**
-  - 完成（自报）：OOP 尾巴（抽象类/接口、equals/hashCode、String/包装类）、ArrayList / HashMap 源码、LeetCode 1 O(n) 复写；Ollama `qwen3:8b` 跑通
-  - 待办：`notes/2026-12-23.md` 尚未提交到仓库；12-22 小测纠正的 4 个点待补进笔记
-  - 明日计划：12-24 并发入门（线程创建、生命周期、常用方法、synchronized、线程池核心参数）+ JVM 基础（内存区域、GC 常识）；LeetCode 217 存在重复元素 / 242 有效的字母异位词
+- **2026-12-23（Day 3，待开始）**
+  - 说明：12-23 凌晨确认——刚完成的是 12-22 的任务，Day 3 任务起床后开始
+  - 计划：上午 OOP 尾巴（抽象类/接口、equals/hashCode 重点、String/包装类速览）；下午 ArrayList / HashMap 源码 + 不看解重写 LeetCode 1 的 O(n) 解法 + 补全 `algo/0002-binary-search.md`；晚上 `notes/2026-12-23.md` + 补 12-22 小测纠正的 4 个点 + commit push
+- **2026-12-24（Day 4，计划）**
+  - 并发入门（线程创建、生命周期、常用方法、synchronized、线程池核心参数）+ JVM 基础（内存区域、GC 常识）；LeetCode 217 存在重复元素 / 242 有效的字母异位词
 
