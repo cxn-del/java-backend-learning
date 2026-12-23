@@ -125,9 +125,10 @@
   - 完成：继承、方法重写、多态；多态 8 题小测（3 对 / 2 半对 / 3 不会：重载 vs 重写、变量看左边、向下转型 + instanceof、初始化顺序待补）；LeetCode 1 两数之和只会暴力 O(n²)，复盘写入 `algo/0001-two-sum.md`；建好独立 `algo/` 复盘文件夹；装好 Ollama 并配置 `qwen3:8b`；新增 LeetCode 704 二分查找笔记（整理为 `algo/0002-binary-search.md` 并入索引，待补全）
   - 卡点：重写规则记错（参数列表必须完全相同）；多态里成员变量看左边混淆
   - 明日计划：12-23 上午 OOP 尾巴（抽象类/接口、equals/hashCode、String/包装类），下午 ArrayList / HashMap 源码 + 重写两数之和 O(n)
-- **2026-12-23（Day 3，待开始）**
-  - 说明：12-23 凌晨确认——刚完成的是 12-22 的任务，Day 3 任务起床后开始
-  - 计划：上午 OOP 尾巴（抽象类/接口、equals/hashCode 重点、String/包装类速览）；下午 ArrayList / HashMap 源码 + 不看解重写 LeetCode 1 的 O(n) 解法 + 补全 `algo/0002-binary-search.md`；晚上 `notes/2026-12-23.md` + 补 12-22 小测纠正的 4 个点 + commit push
+- **2026-12-23（Day 3）**
+  - 完成：抽象类与接口（小测 8 题，补漏 5 点）；Object 与 equals/hashCode（**hashCode 运行逻辑仍不清楚，需复习**）；String 与包装类；ArrayList / HashMap 源码；笔记写入 `notes/2026-12-23.md`（含复习提纲）；晚上再做 2 道算法题并补笔记
+  - 卡点：hashCode 的运行逻辑（hash 扰动 → 桶下标 → 冲突 → 与 equals 配合）
+  - 明日计划：12-24 并发入门 + JVM 基础；LeetCode 217 / 242
 - **2026-12-24（Day 4，计划）**
   - 并发入门（线程创建、生命周期、常用方法、synchronized、线程池核心参数）+ JVM 基础（内存区域、GC 常识）；LeetCode 217 存在重复元素 / 242 有效的字母异位词
 
