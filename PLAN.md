@@ -129,6 +129,14 @@
   - 完成：抽象类与接口（小测 8 题，补漏 5 点）；Object 与 equals/hashCode（**hashCode 运行逻辑仍不清楚，需复习**）；String 与包装类；ArrayList / HashMap 源码；笔记写入 `notes/2026-12-23.md`（含复习提纲）；晚上再做 2 道算法题并补笔记
   - 卡点：hashCode 的运行逻辑（hash 扰动 → 桶下标 → 冲突 → 与 equals 配合）
   - 明日计划：12-24 并发入门 + JVM 基础；LeetCode 217 / 242
-- **2026-12-24（Day 4，计划）**
-  - 并发入门（线程创建、生命周期、常用方法、synchronized、线程池核心参数）+ JVM 基础（内存区域、GC 常识）；LeetCode 217 存在重复元素 / 242 有效的字母异位词
+- **2026-12-24（Day 4）**
+  - 完成：并发入门（三种线程创建方式、Callable+FutureTask 与异常处理、多线程案例为什么加循环、synchronized 概念、线程池 7 参数与创建示例）；JVM 基础（运行时数据区、OOM 与 StackOverflowError、堆为什么要分代、对象晋升、GC 入门）；笔记写入 `notes/2026-12-24.md`（含代码示例 + 复习提纲）；算法 27 移除元素、977 有序数组的平方已复盘
+  - 卡点：hashCode 运行逻辑仍需复习；ArrayList 源码尚未细读
+  - 12-25 休息一天
+- **2026-12-25（Day 5，休息）**
+  - 有事休息，不安排学习任务
+- **2026-12-26（Day 6）—— 补学 Day 5 内容**
+  - 并发后半：线程生命周期与常用方法（sleep/join/interrupt）、synchronized 售票案例实战、线程池实战（execute/submit、4 种拒绝策略）
+  - JVM 后半：对象创建过程、引用类型（强/软/弱/虚）、GC 算法与收集器（G1）、类加载机制
+  - ArrayList 源码补读；LeetCode 217 存在重复元素 / 242 有效的字母异位词
 
