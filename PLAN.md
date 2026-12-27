@@ -139,8 +139,12 @@
   - 完成：并发（Lock/ReentrantLock 售票、阻塞队列 ArrayBlockingQueue 版生产者消费者、Executors 与自定义 ThreadPoolExecutor、execute vs submit、线程命名）；JVM（类加载 7 阶段、四种引用、对象死亡判断 引用计数/可达性分析、运行时数据区、栈帧、StackOverflowError/OOM、堆）；并发专题总结（线程结束方式、共享资源方式、生产者消费者要点、foodflag 标记）
   - 笔记写入 `notes/2026-12-26.md`（含复习提纲）
   - 待补：ArrayList 源码细读、LeetCode 217 / 242（如未做）
-- **2026-12-27（Day 7）—— MySQL 强化开始**
-  - 上午：MySQL 基础回顾（SQL、多表查询、聚合、子查询）
-  - 下午：索引（B+ 树、聚簇索引、回表、覆盖索引、最左前缀、索引失效）+ 事务（ACID、并发问题、隔离级别、MVCC）
-  - 晚上：`explain` 执行计划、慢查询优化入门；笔记 + commit push；算法 1-2 题
+- **2026-12-27（Day 7）**
+  - 完成：安装 MySQL 8.0.46（PATH 配置、DBeaver/图形工具）；SQL 基础（建库建表脚本、SELECT/WHERE/ORDER BY/LIMIT、聚合函数、GROUP BY/HAVING、INNER JOIN/LEFT JOIN/子查询、COUNT 区别、重复插入与 TRUNCATE）；索引（B+ 树、聚簇/二级索引、回表、覆盖索引、联合索引最左前缀、索引失效、EXPLAIN 列）；事务（ACID、脏读/不可重复读/幻读、隔离级别、MVCC 版本链 + ReadView、快照读/当前读）；补充：InnoDB、B+ 树重复值查找、B 树偶分裂
+  - 笔记写入 `notes/2026-12-27.md`（含五部分复习提纲）
+  - 待整理：算法部分（217 / 242 等）明天整理
+- **2026-12-28（Day 8）—— MySQL 巩固 + 算法复盘**
+  - 上午：`EXPLAIN` 实战实验（索引失效案例、联合索引 key_len）+ 慢查询入门 + 事务双窗口实验
+  - 下午：MySQL 综合复习/自测题；算法复盘 217 / 242 写入 `algo/`，补全 `0002-binary-search.md`
+  - 晚上：写 `notes/2026-12-28.md` 并 push
 
