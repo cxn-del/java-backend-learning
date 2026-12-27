@@ -135,8 +135,12 @@
   - 12-25 休息一天
 - **2026-12-25（Day 5，休息）**
   - 有事休息，不安排学习任务
-- **2026-12-26（Day 6）—— 补学 Day 5 内容**
-  - 并发后半：线程生命周期与常用方法（sleep/join/interrupt）、synchronized 售票案例实战、线程池实战（execute/submit、4 种拒绝策略）
-  - JVM 后半：对象创建过程、引用类型（强/软/弱/虚）、GC 算法与收集器（G1）、类加载机制
-  - ArrayList 源码补读；LeetCode 217 存在重复元素 / 242 有效的字母异位词
+- **2026-12-26（Day 6）**
+  - 完成：并发（Lock/ReentrantLock 售票、阻塞队列 ArrayBlockingQueue 版生产者消费者、Executors 与自定义 ThreadPoolExecutor、execute vs submit、线程命名）；JVM（类加载 7 阶段、四种引用、对象死亡判断 引用计数/可达性分析、运行时数据区、栈帧、StackOverflowError/OOM、堆）；并发专题总结（线程结束方式、共享资源方式、生产者消费者要点、foodflag 标记）
+  - 笔记写入 `notes/2026-12-26.md`（含复习提纲）
+  - 待补：ArrayList 源码细读、LeetCode 217 / 242（如未做）
+- **2026-12-27（Day 7）—— MySQL 强化开始**
+  - 上午：MySQL 基础回顾（SQL、多表查询、聚合、子查询）
+  - 下午：索引（B+ 树、聚簇索引、回表、覆盖索引、最左前缀、索引失效）+ 事务（ACID、并发问题、隔离级别、MVCC）
+  - 晚上：`explain` 执行计划、慢查询优化入门；笔记 + commit push；算法 1-2 题
 
