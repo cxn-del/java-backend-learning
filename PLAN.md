@@ -147,7 +147,10 @@
   - 已做：改写 my.ini 慢查询阈值 10s→2s 并重启服务；学习查看慢查询日志；LeetCode 209 长度最小的子数组、59 螺旋矩阵 II 复盘写入 `algo/`（0209、0059）并更新索引
   - 未做（顺延）：`EXPLAIN` 实战实验、事务双窗口实验、MySQL 综合复习、笔记
 - **2026-12-29（Day 9）—— 补学 Day 8 的 MySQL 巩固内容**
-  - 上午：`EXPLAIN` 实战实验（索引失效案例、联合索引 key_len、覆盖索引）+ 慢查询日志查看
-  - 下午：事务双窗口实验（RR vs RC）+ MySQL 综合自测题
-  - 晚上：写 `notes/2026-12-29.md`（标注补 Day 8 内容）并 push；有余力刷 1 题（54 螺旋矩阵 / 3 最长无重复子串）
+  - 完成：索引补充（聚集索引/二级索引/回表、索引创建查看删除语法、SQL 提示 USE/IGNORE/FORCE INDEX、覆盖索引、最左前缀原则）；EXPLAIN 实战（big_user 1 万行：索引失效、联合索引 key_len、覆盖索引）；慢查询日志查看（文件 + mysql.slow_log）；事务双窗口实验（RR vs RC）
+  - 笔记写入 `notes/2026-12-29.md`（含六部分复习提纲）；原始笔记存档 `notes/raw/2026-12-29.txt`；建立 `notes/raw/` 原始笔记暂存区
+- **2026-12-30（Day 10）—— Spring Boot 速通开始**
+  - 上午：Maven 基础 + Spring Boot 项目创建（start.spring.io）、目录结构、application.yml、第一个 REST 接口（@RestController / @GetMapping / @PostMapping）
+  - 下午：MyBatis-Plus 集成（实体 / Mapper / Service）、CRUD 接口；参数校验（@Valid）、统一返回结果、全局异常处理（@RestControllerAdvice）
+  - 晚上：JWT 登录鉴权入门；笔记 + commit push；算法 1 题
 

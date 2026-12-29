@@ -1,0 +1,16 @@
+聚集索引 叶子节点挂的是一行的数据 聚集索引只有一个
+二级索引 会出现回表查询 比如主键是id name是
+select * from user where name="arm"查询 到name为arm的获取到id还会回表查询id索引以获取整行信息
+创建索引
+create [unique|fulltext] index index_name on table_name(index_col_name,....)
+查看索引
+show index from table_name
+删除索引
+drop index index_name on table_name
+最左前缀原则
+sql提示
+use 建议使用
+ignore  不要用这个索引
+force 强制使用这个索引
+覆盖索引
+查询使用了索引，并且需要返回的列，在该索引中已经全部能够找到）
