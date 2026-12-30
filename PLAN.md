@@ -149,8 +149,10 @@
 - **2026-12-29（Day 9）—— 补学 Day 8 的 MySQL 巩固内容**
   - 完成：索引补充（聚集索引/二级索引/回表、索引创建查看删除语法、SQL 提示 USE/IGNORE/FORCE INDEX、覆盖索引、最左前缀原则）；EXPLAIN 实战（big_user 1 万行：索引失效、联合索引 key_len、覆盖索引）；慢查询日志查看（文件 + mysql.slow_log）；事务双窗口实验（RR vs RC）
   - 笔记写入 `notes/2026-12-29.md`（含六部分复习提纲）；原始笔记存档 `notes/raw/2026-12-29.txt`；建立 `notes/raw/` 原始笔记暂存区
-- **2026-12-30（Day 10）—— Spring Boot 速通开始**
-  - 上午：Maven 基础 + Spring Boot 项目创建（start.spring.io）、目录结构、application.yml、第一个 REST 接口（@RestController / @GetMapping / @PostMapping）
-  - 下午：MyBatis-Plus 集成（实体 / Mapper / Service）、CRUD 接口；参数校验（@Valid）、统一返回结果、全局异常处理（@RestControllerAdvice）
-  - 晚上：JWT 登录鉴权入门；笔记 + commit push；算法 1 题
+- **2026-12-30（Day 10）**
+  - 完成：Spring Boot 4.0.11 + JDK 25 项目 `D:\Users\Code\demo` 搭建并跑通；HelloController / UserInfoController / UserInfo / UserInfoMapper / UserInfoService / UserInfoServiceImpl；MyBatis-Plus 3.5.19（boot4 starter，IService 新包名）CRUD 跑通；MySQL 建 sb_demo 库与 user_info 表
+  - 教学调整：用户反馈无法独立写代码、只能照抄 → 改为项目驱动带练（改 → 补 → 写），不再直接给完整答案
+- **2026-12-31（Day 11）—— 项目带练日**
+  - 第一关：A 口述 GET /users 调用链；B 给 user_info 加 phone 字段并让接口返回（改表 → 实体加字段 → 重启测试）
+  - 第二关：填空写新接口 `GET /users/name/{username}`；之后视情况做统一返回 + 全局异常 + 参数校验
 
